@@ -63,7 +63,21 @@ An end-to-end E-Commerce Analytics project using the Brazilian Olist E-Commerce 
 ## Dataset
 Brazilian E-Commerce Public Dataset by Olist (Kaggle).
 
-Dataset license: CC BY-NC-SA 4.0. Use and redistribution must follow the license terms, including attribution, non-commercial use, and share-alike requirements.
+Dataset license: CC BY-NC-SA 4.0. Use and redistribution must follow the license terms, including attribution, non-commercial 
+use, and share-alike requirements.
+## Dashboard Previews
+
+### 1. Sales Analytics Dashboard
+![Sales Dashboard](screenshots/01_Sales_Dashboard.png)
+
+### 2. Customer Analytics Dashboard
+![Customer Dashboard](screenshots/02_Customer_Dashboard.png)
+
+### 3. Product Analytics Dashboard
+![Product Dashboard](screenshots/03_Product_Dashboard.png)
+
+### 4. Delivery & Logistics Dashboard
+![Delivery Dashboard](screenshots/04_Delivery_Dashboard.png)
 
 ## Author
 Saurabh Kumar
