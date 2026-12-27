@@ -1,0 +1,16 @@
+Test,Status,Details
+Orders unique order_id,PASS,
+Customers unique customer_id,PASS,
+Products unique product_id,PASS,
+Sellers unique seller_id,PASS,
+Order items unique order-item combination,PASS,
+Orders -> Customers,PASS,Unmatched: 0
+Items -> Orders,PASS,Unmatched: 0
+Items -> Products,PASS,Unmatched: 0
+Items -> Sellers,PASS,Unmatched: 0
+Payments -> Orders,PASS,Unmatched: 0
+Reviews -> Orders,PASS,Unmatched: 0
+Non-negative item prices,PASS,
+Non-negative freight values,PASS,
+Valid review scores,PASS,
+Valid payment values,PASS,
